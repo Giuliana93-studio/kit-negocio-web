@@ -1,5 +1,5 @@
 ---
-name: landing-page-conversion-audit
+name: auditar-conversion-landing
 description: Audit a landing page, sales page, /enlaces or product/checkout page in our Astro + Sanity + Netlify kit for conversion leaks and return a fix list ordered by expected impact. Use when asked to review, critique or improve a landing page, campaign page (/[slug]), product page or checkout/booking flow, when conversion rate is low, or when someone asks "why isn't this page converting" or wants a CRO review.
 ---
 
