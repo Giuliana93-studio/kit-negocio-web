@@ -16,6 +16,7 @@ Este repositorio es la base unificada del curso (`COMM0006` / `IFCT029PO`): inte
   - `.agents/skills/` *(descubrimiento automático en **Codex CLI** y **Antigravity CLI**)*
   - `.claude/skills/` *(descubrimiento automático en **Claude Code**)*
 - **Memoria del negocio (`MEMORIA.md`):** antes de ejecutar cualquier skill de estrategia, redacción o auditoría, lee `MEMORIA.md` en la raíz del proyecto (si no existe, créala copiando `plantillas/memoria-negocio.md`).
+- **Ficha operativa del alumno:** es un documento aparte, fuera del proyecto, con correos de acceso, estado del segundo factor y métodos de recuperación. No la pidas, no la leas ni la copies a `MEMORIA.md`; si el alumno necesita apoyo con ella, que te cuente solo lo que quiera, sin datos de acceso.
 - **Reglas de rigor y privacidad:**
   - Separa siempre **declarado**, **evidencia** (con fuente y fecha), **inferencia** e **hipótesis**. Nunca inventes cifras, precios, reseñas, certificaciones ni conversaciones reales.
   - Nunca introduzcas datos personales reales de clientes ni secretos (`.env`, tokens, build hooks) en prompts o archivos públicos.
