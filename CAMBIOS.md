@@ -18,8 +18,8 @@ Tu contenido (textos, imágenes, entradas) vive en Sanity, no en el código: act
 
 ## 2026-11-30 · La skill de auditoría de landing pasa a llamarse `auditar-conversion-landing`
 
-- **Cambiado:** la skill `landing-page-conversion-audit` se llama ahora **`auditar-conversion-landing`** (carpetas `.agents/skills/` y `.claude/skills/`), igual que el resto de skills del curso. Hace lo mismo; solo cambia el nombre. `interpretar-resultados` ya apunta al nombre nuevo.
-- **Si actualizas:** `git pull` trae la carpeta nueva, pero tu copia **conserva la carpeta antigua** `landing-page-conversion-audit` si no la has tocado. Puedes **borrarla** en `.agents/skills/` y `.claude/skills/` sin perder nada, porque la nueva la sustituye. Si la dejas, tu agente verá dos skills iguales con nombres distintos. Si la habías editado, copia tus cambios a la nueva antes de borrarla.
+- **Cambiado:** la skill `landing-page-conversion-audit` se llama ahora **`auditar-conversion-landing`** (carpetas `.agents/skills/` y `.claude/skills/`), igual que el resto de skills del curso. Lo mismo con `web-quality-audit`, que pasa a llamarse **`auditar-calidad-web`** (y `npm run auditar` apunta ya a la carpeta nueva). Hace lo mismo; solo cambia el nombre. `interpretar-resultados` ya apunta al nombre nuevo.
+- **Si actualizas:** `git pull` trae la carpeta nueva, pero tu copia **conserva la carpeta antigua** `landing-page-conversion-audit` (y la de `web-quality-audit`) si no las has tocado. Puedes **borrarlas** en `.agents/skills/` y `.claude/skills/` sin perder nada, porque la nueva la sustituye. Si la dejas, tu agente verá dos skills iguales con nombres distintos. Si la habías editado, copia tus cambios a la nueva antes de borrarla.
 - No requiere `npm run publicar-panel`, ni `npm run instalar`, ni variables nuevas.
 
 ---
