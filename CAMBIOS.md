@@ -16,6 +16,13 @@ Tu contenido (textos, imágenes, entradas) vive en Sanity, no en el código: act
 
 ---
 
+## 2026-12-02 · Rutas actuales de Netlify y activación de Forms (`v2026.12.02`)
+
+- **Cambiado:** actualizadas `GUIA-ALTA.md`, `GUIA-MODULOS.md`, `web/.env.example` y comentarios de funciones a la interfaz actual de Netlify (**Add new project**, **Project configuration → Environment variables**, **Developer settings → Build hooks**, **Domain management** y activación inicial de **Forms → Enable form detection**).
+- **Si actualizas:** no requiere `npm run publicar-panel`, ni `npm run instalar`, ni variables nuevas.
+
+---
+
 ## 2026-11-30 · La skill de auditoría de landing pasa a llamarse `auditar-conversion-landing`
 
 - **Cambiado:** la skill `landing-page-conversion-audit` se llama ahora **`auditar-conversion-landing`** (carpetas `.agents/skills/` y `.claude/skills/`), igual que el resto de skills del curso. Lo mismo con `web-quality-audit`, que pasa a llamarse **`auditar-calidad-web`** (y `npm run auditar` apunta ya a la carpeta nueva). Hace lo mismo; solo cambia el nombre. `interpretar-resultados` ya apunta al nombre nuevo.
