@@ -61,6 +61,7 @@ export const temas: Record<string, { principal: string; oscuro: string; suave: s
   verde: { principal: '#2f842b', oscuro: '#1b3a1a', suave: '#f0f7ec' },
   azul: { principal: '#1f6fb2', oscuro: '#12304d', suave: '#eaf3fb' },
   terracota: { principal: '#b5532f', oscuro: '#4a2214', suave: '#fbf0ea' },
+  neutral: { principal: '#57534e', oscuro: '#292524', suave: '#f5f5f4' },
 };
 
 export const estilos = ['clasico', 'moderno', 'editorial'];

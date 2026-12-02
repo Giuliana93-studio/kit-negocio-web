@@ -1,0 +1,62 @@
+---
+import { getContenido } from '../lib/contenido';
+const { negocio } = await getContenido();
+const telefono = negocio.telefono.replace(/\s/g, '');
+const whatsapp = negocio.whatsapp.replace(/\D/g, '');
+const mensaje = encodeURIComponent('Hola, trabajo en un oficio y quiero compartir cómo organizo mis presupuestos y cobros.');
+const emailHref = `mailto:${negocio.email}?subject=${encodeURIComponent('Opinión sobre la propuesta para profesionales de oficios')}`;
+---
+<section class="gestion-visual" aria-labelledby="gestion-visual-titulo">
+  <div class="contenedor">
+    <p class="gestion-etiqueta">La propuesta</p>
+    <h2 id="gestion-visual-titulo">Facturas y documentos de cada trabajo, en orden</h2>
+    <p class="gestion-intro">Estas ilustraciones representan una idea por explorar: reunir la facturación y la documentación de cada encargo en un mismo lugar.</p>
+    <div class="gestion-tarjetas">
+      <article class="gestion-tarjeta">
+        <img src="/factura-digital.svg" alt="Ilustración de una factura digital con datos del trabajo y estado de pago" width="640" height="420" loading="lazy" />
+        <div><h3>Facturación vinculada al trabajo</h3><p>Una ficha para relacionar el presupuesto, el cobro y la factura correspondiente.</p></div>
+      </article>
+      <article class="gestion-tarjeta">
+        <img src="/documentos-oficio.svg" alt="Ilustración de una carpeta con documentos y notas de un encargo" width="640" height="420" loading="lazy" />
+        <div><h3>Documentación localizada</h3><p>La propuesta es tener a mano los documentos y notas asociados a cada encargo.</p></div>
+      </article>
+    </div>
+    <div class="gestion-cta">
+      <div>
+        <h3>¿Trabajas en un oficio?</h3>
+        <p>Cuéntanos cómo llevas presupuestos, cobros y facturas. Tu experiencia ayudará a orientar este proyecto de clase.</p>
+      </div>
+      <div class="gestion-acciones" aria-label="Canales de contacto">
+        {whatsapp && <a class="boton" href={`https://wa.me/${whatsapp}?text=${mensaje}`} target="_blank" rel="noopener noreferrer">Compartir mi experiencia por WhatsApp</a>}
+        {negocio.email && <a class="boton secundario" href={emailHref}>Escribir por correo</a>}
+        {telefono && <a class="gestion-llamada" href={`tel:${telefono}`}>O llámanos al {negocio.telefono}</a>}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .gestion-visual { background: var(--suave); }
+  .gestion-etiqueta { margin: 0 0 .4rem; color: var(--principal); font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .gestion-visual h2 { max-width: 46rem; }
+  .gestion-intro { max-width: 44rem; margin: -.5rem 0 2rem; }
+  .gestion-tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.25rem; }
+  .gestion-tarjeta { overflow: hidden; border: 1px solid color-mix(in srgb, var(--oscuro) 12%, transparent); border-radius: 1rem; background: #fff; }
+  .gestion-tarjeta img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #e7e5e4; }
+  .gestion-tarjeta div { padding: 1.2rem 1.35rem 1.35rem; }
+  .gestion-tarjeta h3 { margin: 0 0 .4rem; }
+  .gestion-tarjeta p { margin: 0; }
+  .gestion-cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; margin-top: 2rem; padding: 1.5rem; border-radius: 1rem; background: var(--oscuro); color: #fff; }
+  .gestion-cta h3 { margin: 0 0 .35rem; color: #fff; font-size: 1.3rem; }
+  .gestion-cta p { max-width: 42rem; margin: 0; }
+  .gestion-acciones { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .65rem; }
+  .gestion-cta .boton { background: #fff; border-color: #fff; color: var(--oscuro); box-shadow: none; }
+  .gestion-cta .boton.secundario { background: transparent; color: #fff; border-color: #fff; }
+  .gestion-llamada { width: 100%; text-align: right; color: #fff; }
+  @media (max-width: 48rem) {
+    .gestion-cta { grid-template-columns: 1fr; }
+    .gestion-acciones { justify-content: flex-start; }
+    .gestion-acciones .boton { width: 100%; text-align: center; }
+    .gestion-llamada { text-align: left; }
+  }
+</style>

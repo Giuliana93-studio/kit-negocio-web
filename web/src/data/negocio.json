@@ -1,59 +1,59 @@
 {
-  "_aviso": "NEGOCIO FICTICIO DE EJEMPLO. Todos los datos son inventados para el curso.",
+  "_aviso": "PROYECTO FICTICIO DE CLASE. El servicio es una propuesta conceptual y no está disponible para contratar.",
   "esEjemplo": true,
   "negocio": {
-    "nombre": "Estudio Almendro",
-    "descripcion": "Diseño y mantenimiento de jardines y terrazas pequeñas en Madrid.",
-    "tipoNegocio": "HomeAndConstructionBusiness",
-    "telefono": "600 000 000",
-    "email": "hola@ejemplo.invalid",
-    "whatsapp": "34600000000",
-    "zona": "Madrid capital y zona norte",
-    "horario": "Lunes a viernes de 9:30 a 19:00",
+    "nombre": "Gestión de oficios",
+    "descripcion": "Concepto de herramienta para organizar presupuestos, cobros y facturas digitales de profesionales de oficios.",
+    "tipoNegocio": "ProfessionalService",
+    "telefono": "603 12 96 89",
+    "email": "lianavice25@gmail.com",
+    "whatsapp": "34603129689",
+    "zona": "Pueblo Nuevo, Madrid",
+    "horario": "",
     "instagram": "",
     "youtube": "",
     "tiktok": "",
     "facebook": "",
     "otraRedNombre": "",
     "otraRed": "",
-    "tema": "verde",
-    "estilo": "clasico"
+    "tema": "neutral",
+    "estilo": "moderno"
   },
   "portada": {
-    "titular": "Una terraza o un jardín que da gusto usar todo el año",
-    "presentacion": "Diseñamos y cuidamos espacios exteriores pequeños para viviendas y comunidades de vecinos. Te explicamos cada paso y el presupuesto antes de empezar.",
-    "textoBoton": "Pide presupuesto",
-    "imagen": "/img-portada.svg",
-    "alt": "Imagen de ejemplo"
+    "titular": "Presupuestos, cobros y facturas en orden",
+    "presentacion": "Una idea de herramienta para profesionales de oficios de Pueblo Nuevo. Reúne en un mismo lugar el seguimiento de cada trabajo, desde el presupuesto hasta la factura.",
+    "textoBoton": "Cuéntanos qué necesitas",
+    "imagen": "/panel-oficios.svg",
+    "alt": "Vista ilustrada de una herramienta para organizar presupuestos, cobros y facturas"
   },
   "servicios": [
     {
       "orden": 1,
-      "nombre": "Diseño de terraza",
-      "descripcion": "Visita, propuesta de plantas y distribución, y lista de compra ajustada a tu presupuesto.",
-      "precio": "Desde 150 €"
+      "nombre": "Preparar presupuestos",
+      "descripcion": "La propuesta es crear y consultar presupuestos de cada trabajo desde un mismo espacio.",
+      "precio": "Funcionalidad propuesta"
     },
     {
       "orden": 2,
-      "nombre": "Mantenimiento mensual",
-      "descripcion": "Poda, riego, abonado y revisión de plagas, con visita fija cada mes.",
-      "precio": "Desde 60 € al mes"
+      "nombre": "Seguir los cobros",
+      "descripcion": "Una vista para tener localizados los pagos pendientes y los ya recibidos.",
+      "precio": "Funcionalidad propuesta"
     },
     {
       "orden": 3,
-      "nombre": "Jardines de comunidad",
-      "descripcion": "Plan de cuidado anual para zonas comunes, con informe de cada visita.",
-      "precio": "Solicita presupuesto"
+      "nombre": "Organizar facturas digitales",
+      "descripcion": "Un apartado para reunir las facturas vinculadas a cada trabajo.",
+      "precio": "Funcionalidad propuesta"
     }
   ],
   "sobre": {
     "mostrar": true,
-    "titulo": "Quiénes somos",
-    "texto": "Somos un estudio pequeño de jardinería. Trabajamos en persona, vamos a ver tu espacio y proponemos solo lo que de verdad necesita.",
+    "titulo": "Una idea pensada para el trabajo diario",
+    "texto": "Este proyecto de clase explora cómo una herramienta sencilla podría ayudar a profesionales de oficios a llevar su gestión administrativa con más orden. Las funciones están planteadas como propuesta y aún no se han validado.",
     "puntos": [
-      "Ciclo formativo en jardinería y floristería",
-      "Atendemos Madrid capital y zona norte",
-      "Presupuesto por escrito antes de empezar"
+      "Concepto ficticio para una clase de marketing",
+      "Público y zona inicial: profesionales de oficios en Pueblo Nuevo",
+      "Nombre, funciones y contacto definitivos pendientes"
     ]
   },
   "resenas": {
@@ -103,16 +103,24 @@
   },
   "preguntas": [
     {
-      "pregunta": "¿Hacéis visita previa?",
-      "respuesta": "Sí. Vamos a ver el espacio y después te enviamos el presupuesto por escrito."
+      "pregunta": "¿Es una herramienta disponible para contratar?",
+      "respuesta": "No. Es un concepto ficticio creado para una clase de marketing; no se puede contratar ni utilizar."
     },
     {
-      "pregunta": "¿Qué zona cubrís?",
-      "respuesta": "Madrid capital y zona norte. Si estás fuera, escríbenos y lo valoramos."
+      "pregunta": "¿A quién va dirigida la idea?",
+      "respuesta": "A profesionales de oficios de Pueblo Nuevo, Madrid. El perfil concreto de cliente todavía está por definir."
+    },
+    {
+      "pregunta": "¿Cómo se organizarían los presupuestos, cobros y facturas?",
+      "respuesta": "La propuesta es reunir esos tres procesos en una herramienta. Las funciones y su funcionamiento aún están por definir y contrastar."
+    },
+    {
+      "pregunta": "¿Puedo contactar por WhatsApp, correo o teléfono?",
+      "respuesta": "Puedes escribir al WhatsApp 603 12 96 89, llamar a ese móvil o enviar un correo a lianavice25@gmail.com. Este proyecto es ficticio y la herramienta todavía no está disponible."
     }
   ],
   "contacto": {
-    "texto": "Cuéntanos qué necesitas y te respondemos en cuanto podamos.",
+    "texto": "¿Trabajas en un oficio? Cuéntanos cómo organizas tus presupuestos, cobros y facturas. Puedes escribirnos por WhatsApp, correo o teléfono.",
     "mostrarFormulario": true
   },
   "newsletter": {
@@ -124,9 +132,9 @@
   },
   "consultaWhatsapp": {
     "mostrar": false,
-    "titulo": "Escríbenos por WhatsApp",
-    "texto": "Déjanos tu nombre y tu consulta y se abrirá WhatsApp con el mensaje ya escrito.",
-    "textoBoton": "Enviar por WhatsApp",
+    "titulo": "Contacto por WhatsApp",
+    "texto": "Canal previsto para la propuesta. El número queda pendiente de configurar.",
+    "textoBoton": "Abrir WhatsApp",
     "consentimiento": "Acepto que guardéis mis datos para atender mi consulta."
   },
   "reservas": {
@@ -135,18 +143,26 @@
     "texto": "Elige el día, la duración y una hora libre. Te confirmamos la reserva enseguida.",
     "textoBoton": "Reservar",
     "consentimiento": "Acepto que guardéis mis datos para gestionar la reserva.",
-    "duraciones": [60],
+    "duraciones": [
+      60
+    ],
     "precioPorHora": 0,
     "horaInicio": "09:00",
     "horaFin": "18:00",
-    "dias": [1, 2, 3, 4, 5],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
     "antelacionHoras": 24,
     "diasMaximos": 60
   },
   "buscadores": {
-    "titulo": "Jardinería y terrazas en Madrid | Estudio Almendro",
-    "descripcion": "Diseño y mantenimiento de terrazas y jardines pequeños en Madrid. Pide presupuesto sin compromiso.",
-    "publicarLlmsTxt": true,
+    "titulo": "Gestión de presupuestos y facturas para oficios | Proyecto de clase",
+    "descripcion": "Concepto ficticio de una herramienta para organizar presupuestos, cobros y facturas digitales para profesionales de oficios de Pueblo Nuevo, Madrid.",
+    "publicarLlmsTxt": false,
     "searchConsole": "",
     "ga4": "",
     "gtm": "",
@@ -154,13 +170,13 @@
     "imagenCompartir": ""
   },
   "legal": {
-    "titular": "Nombre o razón social (ejemplo)",
-    "nif": "00000000X (ejemplo)",
-    "domicilio": "Calle Ejemplo 1, Madrid",
-    "plazoConservacion": "durante el tiempo necesario para atender tu consulta",
+    "titular": "",
+    "nif": "",
+    "domicilio": "",
+    "plazoConservacion": "",
     "tipoVenta": "fisica",
-    "plazoEntrega": "3 a 5 días laborables (ejemplo)",
-    "devoluciones": "14 días naturales desde la recepción, con el producto sin usar (ejemplo)"
+    "plazoEntrega": "",
+    "devoluciones": ""
   },
   "blog": {
     "mostrar": false,

@@ -1,4 +1,4 @@
-:root { --principal: #2f842b; --oscuro: #1b3a1a; --suave: #f0f7ec; --texto: #222; }
+:root { --principal: #57534e; --oscuro: #292524; --suave: #f5f5f4; --texto: #222; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--texto); overflow-wrap: anywhere; }

@@ -10,6 +10,7 @@ const { contacto, negocio } = c;
     <h2>Contacto</h2>
     <p>{contacto.texto}</p>
     <ul>
+      {negocio.whatsapp && <li>WhatsApp: <a href={`https://wa.me/${negocio.whatsapp.replace(/\D/g, '')}`} target="_blank" rel="noopener noreferrer">{negocio.telefono || negocio.whatsapp}</a></li>}
       {negocio.telefono && <li>Teléfono: <a href={`tel:${negocio.telefono.replace(/\s/g, '')}`}>{negocio.telefono}</a></li>}
       {negocio.email && <li>Email: <a href={`mailto:${negocio.email}`}>{negocio.email}</a></li>}
       {negocio.zona && <li>Zona: {negocio.zona}</li>}

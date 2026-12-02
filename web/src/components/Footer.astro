@@ -35,6 +35,7 @@ const seguimiento = Boolean(c.buscadores.ga4 || c.buscadores.gtm || c.buscadores
     <div>
       <p class="pie-titulo">Contacto</p>
       <ul>
+        {n.whatsapp && <li><a href={`https://wa.me/${n.whatsapp.replace(/\D/g, '')}`} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>}
         {n.telefono && <li><a href={`tel:${n.telefono.replace(/\s/g, '')}`}>{n.telefono}</a></li>}
         {n.email && <li><a href={`mailto:${n.email}`}>{n.email}</a></li>}
         {n.zona && <li>{n.zona}</li>}
