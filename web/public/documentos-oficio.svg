@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
   <title id="title">Documentación de un trabajo</title>
   <desc id="desc">Ilustración conceptual de una carpeta con documentos y notas asociadas a un encargo.</desc>
-  <rect width="640" height="420" fill="#e7e5e4"/>
-  <circle cx="105" cy="88" r="62" fill="#d6d3d1"/>
-  <rect x="156" y="66" width="243" height="285" rx="17" fill="#fff" stroke="#d6d3d1" stroke-width="2" transform="rotate(-8 156 66)"/>
-  <rect x="209" y="91" width="236" height="280" rx="18" fill="#fafaf9" stroke="#d6d3d1" stroke-width="2" transform="rotate(7 209 91)"/>
-  <rect x="235" y="130" width="116" height="11" rx="5" fill="#57534e" transform="rotate(7 235 130)"/>
-  <rect x="232" y="160" width="161" height="7" rx="3" fill="#d6d3d1" transform="rotate(7 232 160)"/>
-  <rect x="229" y="182" width="145" height="7" rx="3" fill="#d6d3d1" transform="rotate(7 229 182)"/>
-  <rect x="226" y="204" width="152" height="7" rx="3" fill="#d6d3d1" transform="rotate(7 226 204)"/>
-  <rect x="223" y="226" width="129" height="7" rx="3" fill="#d6d3d1" transform="rotate(7 223 226)"/>
-  <rect x="220" y="248" width="161" height="7" rx="3" fill="#d6d3d1" transform="rotate(7 220 248)"/>
-  <path d="M110 245h116a18 18 0 0 1 18 18v86a18 18 0 0 1-18 18H90a18 18 0 0 1-18-18v-65a18 18 0 0 1 18-18h14l6-21Z" fill="#57534e"/>
-  <path d="M72 286h172v63a18 18 0 0 1-18 18H90a18 18 0 0 1-18-18v-63Z" fill="#78716c"/>
+  <rect width="640" height="420" fill="#fff1df"/>
+  <circle cx="105" cy="88" r="62" fill="#ffd98c"/>
+  <rect x="156" y="66" width="243" height="285" rx="17" fill="#fff" stroke="#a99cff" stroke-width="2" transform="rotate(-8 156 66)"/>
+  <rect x="209" y="91" width="236" height="280" rx="18" fill="#fafaff" stroke="#a99cff" stroke-width="2" transform="rotate(7 209 91)"/>
+  <rect x="235" y="130" width="116" height="11" rx="5" fill="#6658e8" transform="rotate(7 235 130)"/>
+  <rect x="232" y="160" width="161" height="7" rx="3" fill="#c9c1ff" transform="rotate(7 232 160)"/>
+  <rect x="229" y="182" width="145" height="7" rx="3" fill="#63d5c3" transform="rotate(7 229 182)"/>
+  <rect x="226" y="204" width="152" height="7" rx="3" fill="#c9c1ff" transform="rotate(7 226 204)"/>
+  <rect x="223" y="226" width="129" height="7" rx="3" fill="#ffb36b" transform="rotate(7 223 226)"/>
+  <rect x="220" y="248" width="161" height="7" rx="3" fill="#c9c1ff" transform="rotate(7 220 248)"/>
+  <path d="M110 245h116a18 18 0 0 1 18 18v86a18 18 0 0 1-18 18H90a18 18 0 0 1-18-18v-65a18 18 0 0 1 18-18h14l6-21Z" fill="#6658e8"/>
+  <path d="M72 286h172v63a18 18 0 0 1-18 18H90a18 18 0 0 1-18-18v-63Z" fill="#39b8a6"/>
   <rect x="430" y="115" width="144" height="100" rx="16" fill="#fff"/>
-  <rect x="452" y="139" width="82" height="9" rx="4" fill="#57534e"/>
-  <rect x="452" y="160" width="98" height="7" rx="3" fill="#d6d3d1"/>
-  <rect x="452" y="178" width="72" height="7" rx="3" fill="#d6d3d1"/>
-  <circle cx="543" cy="305" r="43" fill="#292524"/>
+  <rect x="452" y="139" width="82" height="9" rx="4" fill="#ed8c46"/>
+  <rect x="452" y="160" width="98" height="7" rx="3" fill="#c9c1ff"/>
+  <rect x="452" y="178" width="72" height="7" rx="3" fill="#63d5c3"/>
+  <circle cx="543" cy="305" r="43" fill="#ed8c46"/>
   <path d="m527 305 11 11 22-24" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
 </svg>
