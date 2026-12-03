@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
   <title id="title">Factura digital de ejemplo</title>
   <desc id="desc">Ilustración conceptual de una factura vinculada a un trabajo, sin datos ni importes reales.</desc>
-  <rect width="640" height="420" fill="#eaf3ff"/>
-  <circle cx="548" cy="75" r="78" fill="#c9f0e9"/>
+  <rect width="640" height="420" fill="#e7e2ff"/>
+  <circle cx="548" cy="75" r="78" fill="#00c2a8"/>
   <rect x="90" y="38" width="330" height="344" rx="20" fill="#fff" stroke="#c9c1ff" stroke-width="2"/>
   <path d="M370 38v70h50" fill="#f4f1ff" stroke="#c9c1ff" stroke-width="2"/>
-  <rect x="122" y="74" width="48" height="48" rx="13" fill="#6658e8"/>
+  <rect x="122" y="74" width="48" height="48" rx="13" fill="#5a37e8"/>
   <path d="M135 100h22m-22 8h17m-17-16h22" stroke="#fff" stroke-linecap="round" stroke-width="3"/>
-  <rect x="186" y="79" width="164" height="10" rx="5" fill="#29255f"/>
-  <rect x="186" y="98" width="120" height="8" rx="4" fill="#63d5c3"/>
-  <text x="122" y="161" fill="#6658e8" font-family="Arial,sans-serif" font-size="13" font-weight="700">FACTURA</text>
-  <rect x="122" y="178" width="120" height="9" rx="4" fill="#c9c1ff"/>
+  <rect x="186" y="79" width="164" height="10" rx="5" fill="#242052"/>
+  <rect x="186" y="98" width="120" height="8" rx="4" fill="#00c2a8"/>
+  <text x="122" y="161" fill="#5a37e8" font-family="Arial,sans-serif" font-size="13" font-weight="700">FACTURA</text>
+  <rect x="122" y="178" width="120" height="9" rx="4" fill="#a078ff"/>
   <rect x="122" y="203" width="248" height="1" fill="#e3e0ff"/>
-  <rect x="122" y="221" width="94" height="8" rx="4" fill="#ed8c46"/>
-  <rect x="300" y="221" width="68" height="8" rx="4" fill="#c9c1ff"/>
-  <rect x="122" y="246" width="135" height="8" rx="4" fill="#c9c1ff"/>
-  <rect x="300" y="246" width="68" height="8" rx="4" fill="#c9c1ff"/>
-  <rect x="122" y="271" width="108" height="8" rx="4" fill="#c9c1ff"/>
-  <rect x="300" y="271" width="68" height="8" rx="4" fill="#c9c1ff"/>
+  <rect x="122" y="221" width="94" height="8" rx="4" fill="#ff702e"/>
+  <rect x="300" y="221" width="68" height="8" rx="4" fill="#a078ff"/>
+  <rect x="122" y="246" width="135" height="8" rx="4" fill="#a078ff"/>
+  <rect x="300" y="246" width="68" height="8" rx="4" fill="#00c2a8"/>
+  <rect x="122" y="271" width="108" height="8" rx="4" fill="#a078ff"/>
+  <rect x="300" y="271" width="68" height="8" rx="4" fill="#ffb21f"/>
   <rect x="122" y="295" width="248" height="1" fill="#e3e0ff"/>
-  <rect x="122" y="316" width="82" height="9" rx="4" fill="#29255f"/>
-  <rect x="278" y="312" width="92" height="17" rx="8" fill="#d9f7ef"/>
-  <text x="294" y="324" fill="#21836f" font-family="Arial,sans-serif" font-size="9" font-weight="700">ESTADO</text>
-  <rect x="450" y="238" width="146" height="118" rx="16" fill="#29255f"/>
-  <circle cx="478" cy="269" r="11" fill="#63d5c3"/>
-  <path d="m473 269 4 4 7-8" fill="none" stroke="#17675e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <rect x="122" y="316" width="82" height="9" rx="4" fill="#242052"/>
+  <rect x="278" y="312" width="92" height="17" rx="8" fill="#d9fff6"/>
+  <text x="294" y="324" fill="#087f70" font-family="Arial,sans-serif" font-size="9" font-weight="700">ESTADO</text>
+  <rect x="450" y="238" width="146" height="118" rx="16" fill="#242052"/>
+  <circle cx="478" cy="269" r="11" fill="#00d6bb"/>
+  <path d="m473 269 4 4 7-8" fill="none" stroke="#075e56" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
   <rect x="499" y="265" width="70" height="8" rx="4" fill="#fff"/>
-  <rect x="470" y="293" width="104" height="7" rx="3" fill="#a99cff"/>
-  <rect x="470" y="314" width="82" height="7" rx="3" fill="#ffb36b"/>
+  <rect x="470" y="293" width="104" height="7" rx="3" fill="#a078ff"/>
+  <rect x="470" y="314" width="82" height="7" rx="3" fill="#ff702e"/>
 </svg>
